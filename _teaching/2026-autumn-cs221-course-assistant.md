@@ -1,7 +1,7 @@
 ---
-title: "Graduate Course Assistant (CA), Artificial Intelligence: Principles and Techniques (CS 221)"
+title: "Graduate Course Assistant, Artificial Intelligence: Principles and Techniques (CS 221)"
 collection: teaching
-type: "Graduate Course Assistant (CA)"
+type: "Graduate Course Assistant"
 permalink: /teaching/2026-autumn-cs221-course-assistant
 venue: "Stanford University Department of Computer Science"
 date: 2026-09-01
