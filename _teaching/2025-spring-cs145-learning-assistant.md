@@ -10,9 +10,7 @@ location: "Los Angeles, CA"
 
 Jan 2026 - Mar 2026 & Apr 2025 - Jun 2025
 
-- Taught fundamental data mining and deep learning concepts to students with varying backgrounds.
-- Led discussion sections for 80+ students; made lecture slides and instructional homework videos; worked with the TA to create practice materials for exams; responded to student questions on Piazza.
-- Applied pedagogy techniques to foster student engagement, promote inclusivity, and clearly explain complex topics.
+Led discussion sections for 80+ students; made lecture slides and instructional homework videos; worked with the TA to create practice materials for exams; responded to student questions on Piazza.
 
 [View student &amp; TA feedback <i class="fas fa-external-link-alt" aria-hidden="true"></i>](https://docs.google.com/spreadsheets/d/1ckSNwytL9MvQQz66iC4_Wax_kN5QmuAI96U3uY96Iuk/edit?usp=drive_link){: .btn .btn--info target="_blank" rel="noopener"}
 
